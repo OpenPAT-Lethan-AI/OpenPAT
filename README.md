@@ -2,7 +2,7 @@
 
 **Building AI systems that help humans learn, research, and get work done through actions — not just text.**
 
-[Website](https://openpat.club) · [Documentation](https://docs.openpat.club) · [API](https://api.openpat.club)
+[Website](https://openpat.club) · [Documentation](https://docs.openpat.club) 
 
 ---
 
